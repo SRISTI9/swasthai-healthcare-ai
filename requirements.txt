@@ -1,0 +1,8 @@
+gradio
+pandas
+plotly
+groq
+fpdf
+SpeechRecognition
+gtts
+pydub
