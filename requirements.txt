@@ -1,5 +1,16 @@
+<<<<<<< HEAD
 streamlit>=1.37,<2
 pandas>=2.2,<3
 plotly>=5.22,<6
 requests>=2.32,<3
 python-dateutil>=2.9,<3
+=======
+gradio
+pandas
+plotly
+groq
+fpdf
+SpeechRecognition
+gtts
+pydub
+>>>>>>> bf36464a49dd0bbb33a45c67e1a86c0dae6793d7
