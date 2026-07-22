@@ -2,6 +2,8 @@
 
 SwasthAI is a safety-first personal health and wellness tracker built for the **Track A** Healthcare Monitoring AI Agent project. It is designed for educational use and must not be used for diagnosis, treatment, or emergency care.
 
+Deployment link : https://swasthai-healthcare-ai-iwauul54em7omdqnk8qwgp.streamlit.app/
+
 ## Features
 
 - Medication schedules and daily adherence check-ins
